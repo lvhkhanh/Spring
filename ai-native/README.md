@@ -37,7 +37,6 @@ AI-native development for this repo means:
 
 ## Files
 
-- `CASAN-roadmap.md`: current position and roadmap to highest AI-native level for this repo.
 - `agentic-delivery/`: a vendor-neutral forward-deployed delivery wiki and engagement brief for applying CCAR-P, Google Agentic Architect, Microsoft FTE, and AWS FDE practices.
 - `agents/`: agentic AI patterns and orchestration templates for RPG-to-Java modernization.
 - `repo_assistant.py`: offline CLI for repository inventory, source briefs, and prompt generation.
